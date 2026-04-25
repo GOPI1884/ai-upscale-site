@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Upscale | Frame-by-Frame AI Video Upscaling</title>
+  <meta
+    name="description"
+    content="AI Upscale transforms low-resolution footage into ultra-HD video with a sleek frame-by-frame upscaling pipeline."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="particles" id="particles" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="#home">
+          <span class="brand-mark"></span>
+          <span class="brand-text">AI Upscale</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel">
+          <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#pipeline">Pipeline</a>
+            <a href="#features">Features</a>
+            <a href="#demo">Demo</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <a class="button button-primary nav-cta" href="#demo">Try Demo</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow">Neural Restoration Engine</span>
+            <h1>Frame-by-Frame AI Video Upscaling Pipeline</h1>
+            <p class="hero-subtitle">
+              Transform low-resolution videos into ultra-HD using advanced AI models,
+              temporal reconstruction, and GPU-accelerated enhancement workflows.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#demo">Upload Video</a>
+              <a class="button button-secondary" href="#pipeline">View Pipeline</a>
+            </div>
+
+            <div class="hero-stats">
+              <article class="stat-card">
+                <span class="stat-value" data-target="8">0</span>
+                <span class="stat-label">Max Output Resolution</span>
+              </article>
+              <article class="stat-card">
+                <span class="stat-value" data-target="240">0</span>
+                <span class="stat-label">Frames Batched / Cycle</span>
+              </article>
+              <article class="stat-card">
+                <span class="stat-value" data-target="98">0</span>
+                <span class="stat-label">Detail Recovery Score</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="hero-orbit">
+              <div class="orbit-ring orbit-ring-a"></div>
+              <div class="orbit-ring orbit-ring-b"></div>
+              <div class="core-panel">
+                <div class="core-header">
+                  <span class="live-pill">Live Pipeline</span>
+                  <span class="dot-cluster">
+                    <i></i><i></i><i></i>
+                  </span>
+                </div>
+                <div class="core-display">
+                  <div class="input-frame">
+                    <span>480p Input</span>
+                  </div>
+                  <div class="flow-beam"></div>
+                  <div class="output-frame">
+                    <span>8K Output</span>
+                  </div>
+                </div>
+                <div class="signal-grid">
+                  <span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-pipeline" id="pipeline">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Core Flow</span>
+            <h2>From compressed footage to cinematic clarity</h2>
+            <p>
+              Each stage is optimized for restoration accuracy, temporal consistency,
+              and artifact-free reconstruction across every frame.
+            </p>
+          </div>
+
+          <div class="pipeline reveal">
+            <div class="pipeline-track" aria-hidden="true"></div>
+
+            <article class="pipeline-step">
+              <div class="step-icon">
+                <span>📼</span>
+              </div>
+              <h3>Input Video</h3>
+              <p>Import 480p or 720p footage with codec-aware preprocessing.</p>
+            </article>
+
+            <article class="pipeline-step">
+              <div class="step-icon">
+                <span>🧩</span>
+              </div>
+              <h3>Frame Extraction</h3>
+              <p>Split the source into clean frame batches for parallel enhancement.</p>
+            </article>
+
+            <article class="pipeline-step">
+              <div class="step-icon">
+                <span>🧠</span>
+              </div>
+              <h3>AI Super Resolution</h3>
+              <p>Recover texture, detail, and sharpness with neural upscale models.</p>
+            </article>
+
+            <article class="pipeline-step">
+              <div class="step-icon">
+                <span>🙂</span>
+              </div>
+              <h3>Face Enhancement</h3>
+              <p>Optionally repair facial regions with targeted identity-preserving passes.</p>
+            </article>
+
+            <article class="pipeline-step">
+              <div class="step-icon">
+                <span>🎞️</span>
+              </div>
+              <h3>Frame Reconstruction</h3>
+              <p>Reassemble enhanced frames with timing sync and temporal smoothing.</p>
+            </article>
+
+            <article class="pipeline-step">
+              <div class="step-icon">
+                <span>✨</span>
+              </div>
+              <h3>Final Output</h3>
+              <p>Export polished 4K or 8K masters with restored detail and clarity.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Why Teams Use It</span>
+            <h2>Built for high-throughput restoration workflows</h2>
+            <p>
+              A premium frontend concept that combines AI dashboard clarity with retro-futuristic visual energy.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <div class="feature-icon">▦</div>
+              <h3>Frame-by-frame processing</h3>
+              <p>Every frame receives precise enhancement rather than broad one-pass scaling.</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon">⚡</div>
+              <h3>GPU acceleration</h3>
+              <p>Pipeline stages are optimized for fast inference and rapid batch throughput.</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon">◈</div>
+              <h3>Multi-model support</h3>
+              <p>Blend Real-ESRGAN, diffusion refinement, and custom restoration networks.</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon">✦</div>
+              <h3>Noise reduction &amp; sharpening</h3>
+              <p>Balance denoising and detail preservation for cleaner cinematic output.</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon">▣</div>
+              <h3>Batch processing</h3>
+              <p>Queue entire libraries of clips and monitor progress from one dashboard.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="demo">
+        <div class="container dashboard-layout">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Dashboard Preview</span>
+            <h2>Monitor every stage in real time</h2>
+            <p>
+              A command-center style layout shows upload status, extracted frames, GPU load, and timeline progress.
+            </p>
+          </div>
+
+          <div class="dashboard-card reveal">
+            <div class="dashboard-topbar">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="dashboard-title">Upscale Session / Demo Queue</div>
+              <div class="status-chip">Processing</div>
+            </div>
+
+            <div class="dashboard-grid">
+              <section class="panel panel-upload">
+                <div class="panel-header">
+                  <h3>Upload Progress</h3>
+                  <span>72%</span>
+                </div>
+                <div class="progress-shell">
+                  <div class="progress-bar"></div>
+                </div>
+                <div class="upload-meta">
+                  <span>Source: VHS_restoration.mov</span>
+                  <span>Target: 4K HDR</span>
+                </div>
+              </section>
+
+              <section class="panel panel-frames">
+                <div class="panel-header">
+                  <h3>Frame Thumbnails</h3>
+                  <span>12,480 extracted</span>
+                </div>
+                <div class="thumb-grid">
+                  <span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </section>
+
+              <section class="panel panel-stats">
+                <div class="panel-header">
+                  <h3>Processing Stats</h3>
+                </div>
+                <div class="metric-row">
+                  <span>FPS</span>
+                  <strong>48.2</strong>
+                </div>
+                <div class="metric-row">
+                  <span>GPU Usage</span>
+                  <strong>91%</strong>
+                </div>
+                <div class="metric-row">
+                  <span>VRAM</span>
+                  <strong>18.4 GB</strong>
+                </div>
+                <div class="metric-row">
+                  <span>Model</span>
+                  <strong>Hybrid SR v3</strong>
+                </div>
+              </section>
+
+              <section class="panel panel-timeline">
+                <div class="panel-header">
+                  <h3>Pipeline Timeline</h3>
+                  <span>Stage 4 / 6</span>
+                </div>
+                <div class="timeline">
+                  <span class="active"></span>
+                  <span class="active"></span>
+                  <span class="active"></span>
+                  <span class="active pulse"></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="timeline-labels">
+                  <span>Input</span>
+                  <span>Extract</span>
+                  <span>SR</span>
+                  <span>Face</span>
+                  <span>Rebuild</span>
+                  <span>Output</span>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Use Cases</span>
+            <h2>Flexible enough for restoration, remastering, and forensic clarity</h2>
+          </div>
+
+          <div class="use-case-grid">
+            <article class="use-case-card reveal">
+              <h3>Old video restoration</h3>
+              <p>Repair aging footage and bring archive recordings into modern delivery formats.</p>
+            </article>
+            <article class="use-case-card reveal">
+              <h3>Anime upscaling</h3>
+              <p>Preserve line art and texture while boosting clarity for large-screen playback.</p>
+            </article>
+            <article class="use-case-card reveal">
+              <h3>Surveillance enhancement</h3>
+              <p>Improve frame detail and readability in low-quality monitoring sources.</p>
+            </article>
+            <article class="use-case-card reveal">
+              <h3>Content remastering</h3>
+              <p>Refresh creator libraries and legacy productions for modern distribution channels.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section" id="contact">
+      <div class="container footer-content">
+        <div>
+          <a class="brand footer-brand" href="#home">
+            <span class="brand-mark"></span>
+            <span class="brand-text">AI Upscale</span>
+          </a>
+          <p class="footer-copy">
+            Premium AI video enhancement experience for static deployment and product showcases.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#">GitHub</a>
+          <a href="#">Docs</a>
+          <a href="#">API</a>
+          <a href="#">Contact</a>
+        </div>
+
+        <p class="copyright">© 2026 AI Upscale. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
